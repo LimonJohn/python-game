@@ -1,0 +1,5 @@
+# Windows: curses не входит в stdlib CPython
+windows-curses==2.4.2; sys_platform == "win32"
+
+# Linux/macOS: curses is part of stdlib.
+

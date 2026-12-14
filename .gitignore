@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Local notes
+*.swp
+*~
+
+# Runtime state
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+game_session.json
+game_records.json
